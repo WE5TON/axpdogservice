@@ -217,7 +217,11 @@ def page(filename, title, desc, content, current="", schema=(), crumbs=(), noind
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url(filename)}">
-<meta property="og:image" content="{SITE}/img/share.jpg">
+<meta property="og:image" content="{SITE}/img/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AXP Dog Service: dog walking, day care and boarding in SA14, with a free consultation">
+<meta name="twitter:image" content="{SITE}/img/share-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>'''
     foot_services = "".join(f'<li><a href="{base}{s["slug"]}.html">{s["name"]}</a></li>' for s in SERVICES)
