@@ -4,3 +4,5 @@ assets/php/
 *.lnk
 *.db
 *.log
+.DS_Store
+__pycache__/
