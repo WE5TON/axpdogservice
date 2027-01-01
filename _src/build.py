@@ -14,7 +14,7 @@ EMAIL = "axpdogservice@outlook.com"
 MOBILE, MOBILE_INTL = "07736 771170", "+447736771170"
 LANDLINE, LANDLINE_INTL = "01269 608384", "+441269608384"
 FACEBOOK = "https://www.facebook.com/A-X-P-Dog-Service-102608428257480"
-REVIEW = "https://g.page/r/CcyqRtM9OPa5EAg/review"
+REVIEW = "https://g.page/r/CUaYE2yQxI_dEAE/review"
 AREA = "SA14, Carmarthenshire"
 UPDATED = "2026-12-11"
 
